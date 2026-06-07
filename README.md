@@ -17,6 +17,7 @@
 - [MathJAX](http://www.mathjax.org/) - Render `LaTeX` formulas in the browser. [Git](https://github.com/mathjax/mathjax)
 - [algebra.js](http://algebra.js.org/) - Build, display, and solve algebraic equations. [Git](https://github.com/nicolewhite/algebra.js)
 - [KaTeX](https://katex.org) - Fastest `LaTeX` renderer for the web. [Git](https://github.com/KaTeX/KaTeX)
+- [@webc.site/math](https://math.webc.site) - Extremely small and fast TeX-to-MathML compiler. [Git](https://github.com/webc-site/math)
 - [`overleaf/overleaf`](https://github.com/overleaf/overleaf)
 
 #### Set theory / Functional Programming
