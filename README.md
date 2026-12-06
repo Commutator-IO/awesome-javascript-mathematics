@@ -18,6 +18,7 @@
 - [algebra.js](http://algebra.js.org/) - Build, display, and solve algebraic equations. [Git](https://github.com/nicolewhite/algebra.js)
 - [KaTeX](https://katex.org) - Fastest `LaTeX` renderer for the web. [Git](https://github.com/KaTeX/KaTeX)
 - [`overleaf/overleaf`](https://github.com/overleaf/overleaf)
+- [bond-math](https://ledgercurve.github.io/bond-dv01-duration-calculator/) - Fixed-coupon bond pricing and risk: price/yield, Macaulay and modified duration, DV01 and convexity, no dependencies. [Git](https://github.com/LedgerCurve/bond-math)
 
 #### Set theory / Functional Programming
 - [Lo-Dash](https://lodash.com/) - Functional programming. [Git](https://github.com/lodash/lodash)
